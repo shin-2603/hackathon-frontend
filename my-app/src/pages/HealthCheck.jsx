@@ -11,7 +11,7 @@ import {
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
 
-export function HealthCheck() {
+export default function HealthCheck() {
   const [status, setStatus] = useState("idle"); // "idle" | "loading" | "success" | "error"
   const [data, setData] = useState(null);
   const [errorMessage, setErrorMessage] = useState("");
