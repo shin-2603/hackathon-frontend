@@ -1,6 +1,6 @@
 import { Outlet, NavLink } from "react-router";
 
-function Home_Layout() {
+function Home1_Layout() {
   return (
     <div className="flex min-h-svh flex-col">
       <header className="flex h-16 items-center border-b px-6 justify-between">
@@ -18,4 +18,4 @@ function Home_Layout() {
   );
 }
 
-export default Home_Layout;
+export default Home1_Layout;
