@@ -6,8 +6,12 @@ function Home1_Layout() {
       <header className="flex h-16 items-center border-b px-6 justify-between">
         <div className="text-2xl font-bold text-left">ヤッホーフリマ</div>
         <div className="flex items-center gap-4">
-          <div className="text-base font-slim">ログイン</div>
-          <div className="text-base font-slim">サインイン</div>
+          <NavLink to="/login" className="text-base font-slim">
+            ログイン
+          </NavLink>
+          <NavLink to="signin" className="text-base font-slim">
+            サインイン
+          </NavLink>
           <div className="rounded-md text-base font-bold text-center">出品</div>
         </div>
       </header>
