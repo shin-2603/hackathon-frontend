@@ -21,7 +21,7 @@ function Home() {
   const [color, setColor] = useState("");
   return (
     <div className="flex flex-1">
-      <aside className="flex-col space-y-4 w">
+      <div className="flex-col space-y-4 w">
         <h3>商品を検索</h3>
         <div>
           <Button>商品を検索</Button>
@@ -116,8 +116,8 @@ function Home() {
             </SelectContent>
           </Select>
         </div>
-      </aside>
-      <div></div>
+      </div>
+      <div>hellow world</div>
     </div>
   );
 }
