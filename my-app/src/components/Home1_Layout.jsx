@@ -5,7 +5,7 @@ function Home_Layout() {
     <div className="flex min-h-svh flex-col">
       <header className="flex h-16 items-center border-b px-6 justify-between">
         <div className="text-2xl font-bold text-left">ヤッホーフリマ</div>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-4">
           <div className="text-base font-slim">ログイン</div>
           <div className="text-base font-slim">サインイン</div>
           <div className="rounded-md text-base font-bold text-center">出品</div>

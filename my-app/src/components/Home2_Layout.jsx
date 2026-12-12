@@ -1,0 +1,20 @@
+import { Outlet, NavLink } from "react-router";
+
+function Home_Layout() {
+  return (
+    <div className="flex min-h-svh flex-col">
+      <header className="flex h-16 items-center border-b px-6 justify-between">
+        <div className="text-2xl font-bold text-left">ヤッホーフリマ</div>
+        <div className="flex items-center gap-2">
+          <div className="text-base font-slim">ログアウト</div>
+          <div className="rounded-md text-base font-bold text-center">出品</div>
+        </div>
+      </header>
+      <main>
+        <Outlet />
+      </main>
+    </div>
+  );
+}
+
+export default Home_Layout;
