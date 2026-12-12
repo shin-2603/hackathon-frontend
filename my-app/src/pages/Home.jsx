@@ -18,6 +18,7 @@ function Home() {
   const [min_price, setMin_price] = useState(0);
   const [max_price, setMax_price] = useState(10000);
   const [condition, setCondition] = useState("");
+  const [shipping_payer, setShipping_payer] = useState("");
   const [color, setColor] = useState("");
   return (
     <div className="flex flex-1">
@@ -106,7 +107,7 @@ function Home() {
         </div>
         <div>
           <Label>送料の負担</Label>
-          <Select value={priority} onValueChange={setPriority}>
+          <Select value={shipping_payer} onValueChange={setShipping_payer}>
             <SelectTrigger>
               <SelectValue placeholder="選択してください" />
             </SelectTrigger>
