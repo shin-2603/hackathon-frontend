@@ -5,7 +5,7 @@ import Home from "./pages/Home";
 export default function App() {
   return (
     <Routes>
-      <Route element={<Home1_Layout />}>
+      <Route path="/" element={<Home1_Layout />}>
         <Route index element={<Home />} />
       </Route>
       <Route path="/HealthCheck" element={<HealthCheck />} />
